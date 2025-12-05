@@ -1,0 +1,10 @@
+flask
+flask-cors
+python-dotenv
+google-generativeai
+sentence-transformers
+scikit-learn
+pandas
+torch
+nltk
+requests
